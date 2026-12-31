@@ -49,7 +49,3 @@ public class Chefao extends Zombie {
         spawnAtLocation(premio);
     }
 }
-
-        spawnAtLocation(premio);
-    }
-}
